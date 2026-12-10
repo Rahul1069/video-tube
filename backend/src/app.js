@@ -14,4 +14,10 @@ app.get('/', (req, res) => {
   res.send('Hello, World!');
 });
 
+// Import routes
+import userRouter from "./routes/user.routes.js"
+
+// Declare routes
+app.use("/api/v1/", userRouter)
+
 export default app;
